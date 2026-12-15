@@ -143,8 +143,10 @@ Open this project plan and tell ChatGPT: **"Resume my Python Pytest Playwright l
 
 ## Progress log
 
-| Days | Status | Notes / blockers |
+| Day | Status | Notes / blockers |
 |---|---|---|
-| 1–7 | Not started | Python foundations |
+| 1 | Completed | Practised strings, loops, conditionals, list traversal and API response dictionary validation. Reviewed `==` vs `is`, mutability, `break` vs `continue`, `append()` vs `extend()`. |
+| 2 | Completed | Practised duplicate removal, common elements, second-largest number, right rotation, list/tuple/set properties, membership and time complexity, mutability, `append()` vs `extend()`. |
+| 3–7 | Not started | Python foundations |
 | 8–14 | Not started | Pytest |
 | 15–21 | Not started | Playwright and framework |
